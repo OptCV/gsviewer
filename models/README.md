@@ -1,0 +1,1 @@
+Drop single-file Gaussian splat exports here: .ply, .splat, .ksplat, .spz, .sog or .rad (where supported by Spark). The GitHub Pages workflow generates index.json for deployment. Do not commit files over GitHub's 100 MiB limit. Use compressed exports. No model is bundled.
